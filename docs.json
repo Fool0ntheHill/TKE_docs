@@ -1162,23 +1162,26 @@
   "navbar": {
     "links": [
       {
-        "label": "文档",
-        "href": "mailto:hi@mintlify.com"
+        "label": "文档中心",
+        "href": "https://cloud.tencent.com/document/product"
       },
       {
-        "label": "备案",
-        "href": "mailto:hi@mintlify.com"
+        "label": "入门中心",
+        "href": "https://cloud.tencent.com/guide"
       },
       {
-        "label": "控制台",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "看板",
-      "href": "https://dashboard.mintlify.com"
-    }
+        "label": "API中心",
+        "href": "https://cloud.tencent.com/document/api"
+      },
+      {
+        "label": "SDK中心",
+        "href": "https://cloud.tencent.com/document/sdk"
+      },
+      {
+        "label": "文档活动",
+        "href": "https://cloud.tencent.com/document/act"
+      }   
+    ]
   },
   "contextual": {
     "options": [
