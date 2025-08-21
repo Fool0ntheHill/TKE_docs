@@ -1,0 +1,291 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "TKE 容器服务文档",
+  "colors": {
+    "primary": "#0070C9",
+    "light": "#E6F7FF",
+    "dark": "#005AA0"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "versions": [
+      {
+        "version": "简体中文",
+        "default": true,
+        "tabs": [
+          {
+            "tab": "容器服务",
+            "groups": [
+              {
+                "group": "动态与公告",
+                "pages": [
+                  {
+                    "group": "产品动态",
+                    "pages": [
+                      "zh/dynamics/product-dynamics/tke-standard-2025",
+                      "zh/dynamics/product-dynamics/tke-standard-2024",
+                      "zh/dynamics/product-dynamics/tke-serverless-2024",
+                      "zh/dynamics/product-dynamics/tke-standard-2023",
+                      "zh/dynamics/product-dynamics/tke-serverless-2023",
+                      "zh/dynamics/product-dynamics/tke-edge-2023",
+                      "zh/dynamics/product-dynamics/cloud-native-etcd"
+                    ]
+                  },
+                  {
+                    "group": "公告",
+                    "pages": [
+                      {
+                        "group": "安全漏洞修复说明",
+                        "pages": [
+                          "zh/dynamics/announcements/security-fixes/cve-2025-1974",
+                          "zh/dynamics/announcements/security-fixes/cve-2025-23359",
+                          "zh/dynamics/announcements/security-fixes/cve-2024-21626"
+                        ]
+                      },
+                      "zh/dynamics/announcements/oom-docker-fix",
+                      "zh/dynamics/announcements/runc-vulnerability-fix",
+                      "zh/dynamics/announcements/kube-proxy-iptables-upgrade",
+                      "zh/dynamics/announcements/apiserver-loopback-cert-fix",
+                      "zh/dynamics/announcements/supernode-pod-host-os-release",
+                      "zh/dynamics/announcements/forward-application-request-v3-offline",
+                      "zh/dynamics/announcements/tke-native-node-rename",
+                      "zh/dynamics/announcements/tke-interface-auth-upgrade",
+                      "zh/dynamics/announcements/nginx-ingress-stop-update",
+                      "zh/dynamics/announcements/tke-edge-offline",
+                      "zh/dynamics/announcements/tke-cluster-serviceaccount-token-fix",
+                      "zh/dynamics/announcements/serverless-t4-vgpu-grid-driver-upgrade",
+                      "zh/dynamics/announcements/qgpu-service-adjustment",
+                      "zh/dynamics/announcements/serverless-t4-vgpu-spec-change",
+                      "zh/dynamics/announcements/extended-scheduler-offline",
+                      "zh/dynamics/announcements/tke-serverless-pricing-adjustment",
+                      "zh/dynamics/announcements/service-ingress-component-upgrade",
+                      "zh/dynamics/announcements/eks-rename-to-serverless",
+                      "zh/dynamics/announcements/tke-managed-master-upgrade",
+                      "zh/dynamics/announcements/tke-edge-billing",
+                      "zh/dynamics/announcements/basic-monitoring-upgrade",
+                      "zh/dynamics/announcements/managed-cluster-quota-adjustment",
+                      "zh/dynamics/announcements/kubernetes-version-offline",
+                      "zh/dynamics/announcements/tke-cloud-native-monitoring-offline",
+                      "zh/dynamics/announcements/basic-monitoring-architecture-upgrade",
+                      "zh/dynamics/announcements/tke-managed-cluster-billing",
+                      "zh/dynamics/announcements/stop-node-kubeconfig-distribution"
+                    ]
+                  },
+                  {
+                    "group": "产品发布记录",
+                    "pages": [
+                      {
+                        "group": "Kubernetes 版本维护说明",
+                        "pages": [
+                          "zh/dynamics/release-records/kubernetes-version-maintenance/maintenance-mechanism",
+                          "zh/dynamics/release-records/kubernetes-version-maintenance/major-version-update",
+                          "zh/dynamics/release-records/kubernetes-version-maintenance/revision-version-history"
+                        ]
+                      },
+                      {
+                        "group": "Runtime 版本维护说明",
+                        "pages": [
+                          "zh/dynamics/release-records/runtime-version-maintenance/revision-version-history"
+                        ]
+                      },
+                      {
+                        "group": "组件版本维护说明",
+                        "pages": [
+                          "zh/dynamics/release-records/component-version-maintenance/component-version-update",
+                          "zh/dynamics/release-records/component-version-maintenance/cbs-csi",
+                          "zh/dynamics/release-records/component-version-maintenance/coredns",
+                          "zh/dynamics/release-records/component-version-maintenance/cerberus",
+                          "zh/dynamics/release-records/component-version-maintenance/cfs-csi",
+                          "zh/dynamics/release-records/component-version-maintenance/cfsturbo-csi",
+                          "zh/dynamics/release-records/component-version-maintenance/cos-csi",
+                          "zh/dynamics/release-records/component-version-maintenance/cluster-autoscaler",
+                          "zh/dynamics/release-records/component-version-maintenance/craned",
+                          "zh/dynamics/release-records/component-version-maintenance/cranes-scheduler",
+                          "zh/dynamics/release-records/component-version-maintenance/descheduler",
+                          "zh/dynamics/release-records/component-version-maintenance/dynamic-scheduler",
+                          "zh/dynamics/release-records/component-version-maintenance/imc-operator",
+                          "zh/dynamics/release-records/component-version-maintenance/goosefs-csi",
+                          "zh/dynamics/release-records/component-version-maintenance/hpc",
+                          "zh/dynamics/release-records/component-version-maintenance/network-policy",
+                          "zh/dynamics/release-records/component-version-maintenance/nginx-ingress",
+                          "zh/dynamics/release-records/component-version-maintenance/node-problem-detector-plus",
+                          "zh/dynamics/release-records/component-version-maintenance/nvidia-gpu",
+                          "zh/dynamics/release-records/component-version-maintenance/pod-identity-webhook",
+                          "zh/dynamics/release-records/component-version-maintenance/qgpu",
+                          "zh/dynamics/release-records/component-version-maintenance/qos-agent",
+                          "zh/dynamics/release-records/component-version-maintenance/security-group-policy",
+                          "zh/dynamics/release-records/component-version-maintenance/tke-backup",
+                          "zh/dynamics/release-records/component-version-maintenance/external-edge"
+                        ]
+                      },
+                      "zh/dynamics/release-records/log-component-version",
+                      "zh/dynamics/release-records/vpc-cni-component-changes",
+                      "zh/dynamics/release-records/monitoring-component-version",
+                      "zh/dynamics/release-records/supernode-component-version",
+                      "zh/dynamics/release-records/health-check-component-version"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "产品简介",
+                "pages": [
+                  "zh/product-introduction/product-overview",
+                  "zh/product-introduction/product-advantages",
+                  "zh/product-introduction/product-architecture",
+                  "zh/product-introduction/application-scenarios",
+                  "zh/product-introduction/product-features",
+                  "zh/product-introduction/basic-concepts",
+                  "zh/product-introduction/kubernetes-terminology-mapping"
+                ]
+              },
+              {
+                "group": "购买指南",
+                "pages": [
+                  "zh/purchase-guide/purchase-guide"
+                ]
+              },
+              {
+                "group": "快速入门",
+                "pages": [
+                  {
+                    "group": "新手指引",
+                    "pages": [
+                      "zh/quick-start/beginner-guide/create-standard-cluster-quickly"
+                    ]
+                  },
+                  {
+                    "group": "入门示例",
+                    "pages": [
+                      "zh/quick-start/getting-started-examples/create-simple-nginx-service",
+                      "zh/quick-start/getting-started-examples/manually-build-hello-world-service",
+                      "zh/quick-start/getting-started-examples/single-instance-wordpress",
+                      "zh/quick-start/getting-started-examples/wordpress-with-tencentdb",
+                      "zh/quick-start/getting-started-examples/build-simple-web-application"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "TKE 标准集群指南",
+                "pages": [
+                  "zh/tke-standard-cluster/overview",
+                  {
+                    "group": "购买 TKE 标准集群",
+                    "pages": [
+                      "zh/tke-standard-cluster/purchase/billing-overview",
+                      "zh/tke-standard-cluster/purchase/purchase-instructions",
+                      "zh/tke-standard-cluster/purchase/overdue-payment-instructions",
+                      "zh/tke-standard-cluster/purchase/regions-and-availability-zones",
+                      "zh/tke-standard-cluster/purchase/cluster-quota-limits",
+                      "zh/tke-standard-cluster/purchase/node-public-ip-instructions",
+                      "zh/tke-standard-cluster/purchase/security-group-settings",
+                      "zh/tke-standard-cluster/purchase/cluster-resource-project-instructions",
+                      "zh/tke-standard-cluster/purchase/high-risk-operations",
+                      "zh/tke-standard-cluster/purchase/cloud-container-deployment-checklist",
+                      "zh/tke-standard-cluster/purchase/open-source-components"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "TKE Serverless 集群指南",
+                "pages": [
+                  "zh/tke-serverless-cluster/overview"
+                ]
+              },
+              {
+                "group": "TKE 注册集群指南",
+                "pages": [
+                  "zh/tke-registered-cluster/overview"
+                ]
+              },
+              {
+                "group": "实践教程",
+                "pages": [
+                  "zh/best-practices/overview"
+                ]
+              },
+              {
+                "group": "故障处理",
+                "pages": [
+                  "zh/troubleshooting/overview"
+                ]
+              },
+              {
+                "group": "常见问题",
+                "pages": [
+                  "zh/faq/overview"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "文档",
+          "href": "https://cloud.tencent.com/document/product/457",
+          "icon": "book-open-cover"
+        },
+        {
+          "anchor": "社区",
+          "href": "https://cloud.tencent.com/developer/column/1116",
+          "icon": "users"
+        },
+        {
+          "anchor": "控制台",
+          "href": "https://console.cloud.tencent.com/tke2",
+          "icon": "desktop"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/Group 1.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "文档",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "备案",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "控制台",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "看板",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+     "copy",
+     "view",
+     "chatgpt",
+     "claude",
+     "perplexity",
+     "mcp",
+     "cursor",
+     "vscode"
+   ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}

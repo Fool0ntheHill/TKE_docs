@@ -1,0 +1,6 @@
+Hello world! This is my content I want to reuse across pages. My keyword of the
+day is {word}.
+
+export const myName = 'my name';
+
+export const myObject = { fruit: 'strawberries' };

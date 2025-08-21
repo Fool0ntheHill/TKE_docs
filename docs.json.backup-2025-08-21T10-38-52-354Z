@@ -1,0 +1,196 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "TKE 容器服务文档",
+  "colors": {
+    "primary": "#0070C9",
+    "light": "#E6F7FF",
+    "dark": "#005AA0"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "versions": [
+      {
+        "version": "简体中文",
+        "default": true,
+        "tabs": [
+          {
+            "tab": "产品介绍",
+            "keywords": [
+              "动态与公告",
+              "产品简介"
+            ],
+            "groups": [
+              {
+                "group": "动态与公告",
+                "pages": [
+                  {
+                    "group": "产品动态",
+                    "pages": [
+                      "zh/dynamic-and-announcements/product-dynamic/tke-standard-cluster-dynamic-2025-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-standard-cluster-dynamic-2024-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-server-less-cluster-dynamic-2024-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-standard-cluster-dynamic-2023-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-server-less-cluster-dynamic-2023-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-edge-cluster-dynamic-2023-year"
+                    ]
+                  },
+                  {
+                    "group": "公告",
+                    "pages": [
+                      {
+                        "group": "安全漏洞修复说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/announcements/security-vulnerability-fix-guide/cve-2025-1974-vulnerability-fix-guide",
+                          "zh/dynamic-and-announcements/announcements/security-vulnerability-fix-guide/cve-2025-23359-vulnerability-fix-guide",
+                          "zh/dynamic-and-announcements/announcements/security-vulnerability-fix-guide/cve-2024-21626-vulnerability-fix-guide"
+                        ]
+                      },
+                      "zh/dynamic-and-announcements/announcements/oom-cause-docker-stop-run-back-restart-fix",
+                      "zh/dynamic-and-announcements/announcements/runc-vulnerability-cve-2021-30465-fix-guide",
+                      "zh/dynamic-and-announcements/announcements/kube-proxy-ip-tables-backend-switch-forwarding-upgrade-through",
+                      "zh/dynamic-and-announcements/announcements/api-server-loopback-certificate-expired-questions-solution",
+                      "zh/dynamic-and-announcements/announcements/super-node-pod-host-operating-system-release-announcements-optimization-node-lost-questions",
+                      "zh/dynamic-and-announcements/announcements/container-service-forwardapplication-request-v3-connect-offline-through",
+                      "zh/dynamic-and-announcements/announcements/tke-native-node-part-separate-product-through",
+                      "zh/dynamic-and-announcements/announcements/tke-part-separate-connect-upgrade-announcements",
+                      "zh/dynamic-and-announcements/announcements/nginx-ingress-extensions-stop-update-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-edge-edge-container-service-offline-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-cluster-service-account-token-expired-solution",
+                      "zh/dynamic-and-announcements/announcements/server-less-container-service-t4-v-gpu-pod-grid-version-upgrade-announcements",
+                      "zh/dynamic-and-announcements/announcements/q-gpu-service-adjust-announcements",
+                      "zh/dynamic-and-announcements/announcements/about-about-server-less-container-service-t4-v-gpu-pod-specifications-change-transformation-announcements",
+                      "zh/dynamic-and-announcements/announcements/extension-scheduler-offline-announcements",
+                      "zh/dynamic-and-announcements/announcements/about-about-tke-server-less-about-2023-year-7-month-1-day-to-part-separate-product-perform-through",
+                      "zh/dynamic-and-announcements/announcements/about-about-service-ingress-component-management-mode-upgrade-through",
+                      "zh/dynamic-and-announcements/announcements/about-about-elastic-container-service-eks-for-server-less-container-service-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-cluster-master-component-version-upgrade-through",
+                      "zh/dynamic-and-announcements/announcements/tke-edge-cluster-billing-through",
+                      "zh/dynamic-and-announcements/announcements/basic-component-upgrade-announcements",
+                      "zh/dynamic-and-announcements/announcements/about-about-cluster-resources-quota-adjust-guide",
+                      "zh/dynamic-and-announcements/announcements/kube-rnetes-version-offline-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-cloud-native-about-2022-year-5-month-16-day-1000-hour-between-offline-through",
+                      "zh/dynamic-and-announcements/announcements/basic-architecture-upgrade",
+                      "zh/dynamic-and-announcements/announcements/tke-about-2022-year-3-month-21-day-1000-hour-between-to-cluster-billing-through",
+                      "zh/dynamic-and-announcements/announcements/about-about-stop-down-node-kube-config-file-guide"
+                    ]
+                  },
+                  {
+                    "group": "产品发布记录",
+                    "pages": [
+                      {
+                        "group": "Kubernetes 版本维护说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/product-release-records/kube-rnetes-version-maintenance-guide/tke-kube-rnetes-version-maintenance-mechanism",
+                          "zh/dynamic-and-announcements/product-release-records/kube-rnetes-version-maintenance-guide/tke-kube-rnetes-major-version-update-guide",
+                          "zh/dynamic-and-announcements/product-release-records/kube-rnetes-version-maintenance-guide/tke-kube-rnetes-revision-version-history"
+                        ]
+                      },
+                      {
+                        "group": "Runtime 版本维护说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/product-release-records/run-time-version-maintenance-guide/tke-run-time-revision-version-history"
+                        ]
+                      },
+                      {
+                        "group": "组件版本维护说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/component-version-update-guide",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cbs-csi-tencent-cloud-disk-storage-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/coredns-domain-resolution",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cerberus-image-signature-verification-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cfs-csi-tencent-cloud-file-storage-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cfsturbo-csi-tencent-cloud-high-performance-parallel-filesystem",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cos-csi-tencent-cloud-object-storage-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cluster-autoscaler-ca-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/craned-request-recommendation-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/cranes-scheduler-native-node-dedicated-scheduler",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/de-scheduler-rescheduler-plugin",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/dynamic-scheduler-dynamic-scheduler",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/imc-operator-image-cache",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/goosefs-csi-tencent-cloud-data-accelerator-goosefs",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/hpc-scheduled-hpa-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/network-policy-network-policy-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/nginx-ingress-open-source-layer7-network-access-layer",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/node-problem-detector-plus-node-monitoring",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/nvidia-gpu-nvidia-gpu-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/pod-identity-webhook-pod-identity-injector",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/q-gpu-gpu-isolation-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/qos-agent-qos-assurance-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/security-group-policy-security-group-policy-plugin",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/tke-backup-backup-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-guide/external-edge-registered-node-public-network-component"
+                        ]
+                      },
+                      "zh/dynamic-and-announcements/product-release-records/log-component-version-guide",
+                      "zh/dynamic-and-announcements/product-release-records/vpc-cni-eni-ip-amd-component-changes-records",
+                      "zh/dynamic-and-announcements/product-release-records/component-version-guide",
+                      "zh/dynamic-and-announcements/product-release-records/super-node-component-version-guide",
+                      "zh/dynamic-and-announcements/product-release-records/health-check-component-version-guide"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "产品简介",
+                "pages": [
+                  "zh/product-introduction/product-overview",
+                  "zh/product-introduction/product-advantages",
+                  "zh/product-introduction/product-architecture",
+                  "zh/product-introduction/application-scenario",
+                  "zh/product-introduction/product-features",
+                  "zh/product-introduction/basic-concepts",
+                  "zh/product-introduction/native-kube-rnetes-terminology-mapping"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/Group 1.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "文档",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "备案",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "控制台",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "看板",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}

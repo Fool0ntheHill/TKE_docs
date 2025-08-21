@@ -1,0 +1,126 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "TKE 容器服务文档",
+  "colors": {
+    "primary": "#0070C9",
+    "light": "#E6F7FF",
+    "dark": "#005AA0"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "versions": [
+      {
+        "version": "简体中文",
+        "default": true,
+        "tabs": [
+          {
+            "tab": "容器服务",
+            "groups": [
+              {
+                "group": "使用文档",
+                "pages": [
+                  {
+                    "group": "产品简介",
+                    "pages": [
+                      "zh/product-introduction/product-overview",
+                      "zh/product-introduction/product-advantages",
+                      "zh/product-introduction/product-architecture"
+                    ]
+                  },
+                  {
+                    "group": "快速入门",
+                    "pages": [
+                      {
+                        "group": "新手指引",
+                        "pages": [
+                          "zh/quick-start/beginner-guide/quick-create-item-standard-cluster"
+                        ]
+                      },
+                      {
+                        "group": "入门示例",
+                        "pages": [
+                          "zh/quick-start/start-examples/create-simple-nginx-service",
+                          "zh/quick-start/start-examples/manual-build-hello-world-service"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "TKE 标准集群指南",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/tke-standard-cluster-overview",
+                      {
+                        "group": "购买 TKE 标准集群",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/purchase-guide",
+                          "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/container-service-security-group-settings"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "常见问题",
+                    "pages": [
+                      {
+                        "group": "TKE 标准集群",
+                        "pages": [
+                          "zh/faq/tke-standard-cluster/cluster-related",
+                          "zh/faq/tke-standard-cluster/expansion-scale-down-related"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/Group 1.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "文档",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "备案",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "控制台",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "看板",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}

@@ -1,0 +1,1216 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "TKE 容器服务文档",
+  "colors": {
+    "primary": "#0070C9",
+    "light": "#E6F7FF",
+    "dark": "#005AA0"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "versions": [
+      {
+        "version": "简体中文",
+        "default": true,
+        "tabs": [
+          {
+            "tab": "文档",
+            "groups": [
+              {
+                "group": "动态与公告",
+                "pages": [
+                  {
+                    "group": "产品动态",
+                    "pages": [
+                      "zh/dynamic-and-announcements/product-dynamic/tke-standard-cluster-dynamic-2025-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-standard-cluster-dynamic-2024-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-server-less-cluster-dynamic-2024-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-standard-cluster-dynamic-2023-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-server-less-cluster-dynamic-2023-year",
+                      "zh/dynamic-and-announcements/product-dynamic/tke-edge-cluster-dynamic-2023-year"
+                    ]
+                  },
+                  {
+                    "group": "公告",
+                    "pages": [
+                      {
+                        "group": "安全漏洞修复说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/announcements/security-vulnerability-fix-descr-ip-tion/cve-2025-1974-vulnerability-fix-descr-ip-tion",
+                          "zh/dynamic-and-announcements/announcements/security-vulnerability-fix-descr-ip-tion/cve-2025-23359-vulnerability-fix-descr-ip-tion",
+                          "zh/dynamic-and-announcements/announcements/security-vulnerability-fix-descr-ip-tion/cve-2024-21626-vulnerability-fix-descr-ip-tion"
+                        ]
+                      },
+                      "zh/dynamic-and-announcements/announcements/oom-cause-docker-stop-run-back-restart-fix",
+                      "zh/dynamic-and-announcements/announcements/runc-vulnerability-cve-2021-30465-fix-descr-ip-tion",
+                      "zh/dynamic-and-announcements/announcements/kube-proxy-ip-tables-backend-switch-forwarding-upgrade-through",
+                      "zh/dynamic-and-announcements/announcements/api-server-loopback-certificate-expired-questions-solution",
+                      "zh/dynamic-and-announcements/announcements/super-node-pod-host-operating-system-release-announcements-optimization-node-lost-questions",
+                      "zh/dynamic-and-announcements/announcements/container-service-forwardapplication-request-v3-connect-offline-through",
+                      "zh/dynamic-and-announcements/announcements/tke-native-node-part-separate-product-through",
+                      "zh/dynamic-and-announcements/announcements/tke-part-separate-connect-upgrade-announcements",
+                      "zh/dynamic-and-announcements/announcements/nginx-ingress-extensions-stop-update-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-edge-edge-container-service-offline-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-cluster-service-account-token-expired-solution",
+                      "zh/dynamic-and-announcements/announcements/server-less-container-service-t4-v-gpu-pod-grid-version-upgrade-announcements",
+                      "zh/dynamic-and-announcements/announcements/q-gpu-service-adjust-announcements",
+                      "zh/dynamic-and-announcements/announcements/about-about-server-less-container-service-t4-v-gpu-pod-specifications-change-transformation-announcements",
+                      "zh/dynamic-and-announcements/announcements/extension-scheduler-offline-announcements",
+                      "zh/dynamic-and-announcements/announcements/about-about-tke-server-less-about-2023-year-7-month-1-day-to-part-separate-product-perform-through",
+                      "zh/dynamic-and-announcements/announcements/about-about-service-ingress-component-management-mode-upgrade-through",
+                      "zh/dynamic-and-announcements/announcements/about-about-elastic-container-service-eks-for-server-less-container-service-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-cluster-master-component-version-upgrade-through",
+                      "zh/dynamic-and-announcements/announcements/tke-edge-cluster-billing-through",
+                      "zh/dynamic-and-announcements/announcements/basic-component-upgrade-announcements",
+                      "zh/dynamic-and-announcements/announcements/about-about-cluster-resources-quota-adjust-descr-ip-tion",
+                      "zh/dynamic-and-announcements/announcements/kube-rnetes-version-offline-announcements",
+                      "zh/dynamic-and-announcements/announcements/tke-cloud-native-about-2022-year-5-month-16-day-1000-hour-between-offline-through",
+                      "zh/dynamic-and-announcements/announcements/basic-architecture-upgrade",
+                      "zh/dynamic-and-announcements/announcements/tke-about-2022-year-3-month-21-day-1000-hour-between-to-cluster-billing-through",
+                      "zh/dynamic-and-announcements/announcements/about-about-stop-down-node-kube-config-file-descr-ip-tion"
+                    ]
+                  },
+                  {
+                    "group": "产品发布记录",
+                    "pages": [
+                      {
+                        "group": "Kubernetes 版本维护说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/product-release-records/kube-rnetes-version-maintenance-descr-ip-tion/tke-kube-rnetes-version-maintenance-mechanism",
+                          "zh/dynamic-and-announcements/product-release-records/kube-rnetes-version-maintenance-descr-ip-tion/tke-kube-rnetes-major-version-update-descr-ip-tion",
+                          "zh/dynamic-and-announcements/product-release-records/kube-rnetes-version-maintenance-descr-ip-tion/tke-kube-rnetes-revision-version-history"
+                        ]
+                      },
+                      {
+                        "group": "Runtime 版本维护说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/product-release-records/run-time-version-maintenance-descr-ip-tion/tke-run-time-revision-version-history"
+                        ]
+                      },
+                      {
+                        "group": "组件版本维护说明",
+                        "pages": [
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/component-version-update-descr-ip-tion",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cbs-csi-tencent-cloud-disk-storage-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/coredns-domain-resolution",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cerberus-image-signature-verification-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cfs-csi-tencent-cloud-file-storage-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cfsturbo-csi-tencent-cloud-high-performance-parallel-filesystem",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cos-csi-tencent-cloud-object-storage-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cluster-autoscaler-ca-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/craned-request-recommendation-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/cranes-scheduler-native-node-dedicated-scheduler",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/de-scheduler-rescheduler-plugin",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/dynamic-scheduler-dynamic-scheduler",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/imc-operator-image-cache",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/goosefs-csi-tencent-cloud-data-accelerator-goosefs",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/hpc-scheduled-hpa-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/network-policy-network-policy-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/nginx-ingress-open-source-layer7-network-access-layer",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/node-problem-detector-plus-node-monitoring",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/nvidia-gpu-nvidia-gpu-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/pod-identity-webhook-pod-identity-injector",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/q-gpu-gpu-isolation-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/qos-agent-qos-assurance-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/security-group-policy-security-group-policy-plugin",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/tke-backup-backup-component",
+                          "zh/dynamic-and-announcements/product-release-records/component-version-maintenance-descr-ip-tion/external-edge-registered-node-public-network-component"
+                        ]
+                      },
+                      "zh/dynamic-and-announcements/product-release-records/log-component-version-descr-ip-tion",
+                      "zh/dynamic-and-announcements/product-release-records/vpc-cni-eni-ip-amd-component-changes-records",
+                      "zh/dynamic-and-announcements/product-release-records/component-version-descr-ip-tion",
+                      "zh/dynamic-and-announcements/product-release-records/super-node-component-version-descr-ip-tion",
+                      "zh/dynamic-and-announcements/product-release-records/health-check-component-version-descr-ip-tion"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "产品简介",
+                "pages": [
+                  "zh/product-introduction/product-overview",
+                  "zh/product-introduction/product-advantages",
+                  "zh/product-introduction/product-architecture",
+                  "zh/product-introduction/application-scenario",
+                  "zh/product-introduction/product-features",
+                  "zh/product-introduction/basic-concepts",
+                  "zh/product-introduction/native-kube-rnetes-terminology-mapping"
+                ]
+              },
+              "zh/cloud-native-service-guide/cloud-native-etcd/purchase-guide",
+              {
+                "group": "快速入门",
+                "pages": [
+                  {
+                    "group": "新手指引",
+                    "pages": [
+                      "zh/quick-start/beginner-guide/quick-create-item-standard-cluster"
+                    ]
+                  },
+                  {
+                    "group": "入门示例",
+                    "pages": [
+                      "zh/quick-start/start-examples/create-simple-nginx-service",
+                      "zh/quick-start/start-examples/manual-build-hello-world-service",
+                      "zh/quick-start/start-examples/single-instance-wordpress",
+                      "zh/quick-start/start-examples/use-tencentdb-wordpress",
+                      "zh/quick-start/start-examples/build-simple-web-application"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "TKE 标准集群指南",
+                "pages": [
+                  "zh/tke-standard-cluster-guide/tke-standard-cluster-overview",
+                  {
+                    "group": "购买 TKE 标准集群",
+                    "pages": [
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/billing-overview",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/purchase-descr-ip-tion",
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/overdue-payment-descr-ip-tion",
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/regions-availability-zones",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/purchase-cluster-quota-limits",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/container-service-node-public-network-ip-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/container-service-security-group-settings",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/cluster-add-resources-belong-to-project-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/container-service-high-risk-operations",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/cloud-container-application-deployment-check-list",
+                      "zh/tke-standard-cluster-guide/purchase-tke-standard-cluster/open-source-component"
+                    ]
+                  },
+                  {
+                    "group": "权限管理",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/tke-standard-cluster-guide/permissions-management/service-authorization-related-role-permissions-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/permissions-management/tcr-image-repository-resources-level-permissions-settings",
+                      {
+                        "group": "TKE 集群级权限控制",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/permissions-management/tke-cluster-level-permissions-control/use-tke-preset-policy-authorization",
+                          "zh/tke-standard-cluster-guide/permissions-management/tke-cluster-level-permissions-control/use-custom-policy-authorization",
+                          {
+                            "group": "使用示例",
+                            "pages": [
+                              "zh/tke-standard-cluster-guide/permissions-management/tke-cluster-level-permissions-control/use-examples/through-tags-for-sub-account-configuration-batch-cluster-full-access-permissions",
+                              "zh/tke-standard-cluster-guide/permissions-management/tke-cluster-level-permissions-control/use-examples/configuration-sub-account-to-single-item-tke-cluster-management-permissions",
+                              "zh/tke-standard-cluster-guide/permissions-management/tke-cluster-level-permissions-control/use-examples/configuration-sub-account-to-tke-service-full-access-or-read-only-permissions"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "group": "TKE Kubernetes 对象级权限控制",
+                        "pages": [
+                          "zh/practice-tutorial/service-deployment/overview",
+                          "zh/tke-standard-cluster-guide/permissions-management/tke-kube-rnetes-object-level-permissions-control/authorization-mode-comparison",
+                          "zh/tke-standard-cluster-guide/permissions-management/tke-kube-rnetes-object-level-permissions-control/use-preset-identity-authorization",
+                          "zh/tke-standard-cluster-guide/permissions-management/tke-kube-rnetes-object-level-permissions-control/custom-policy-authorization"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/permissions-management/update-sub-account-tke-cluster-access-credentials"
+                    ]
+                  },
+                  {
+                    "group": "集群管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/cluster-management/cluster-overview",
+                      "zh/tke-standard-cluster-guide/cluster-management/cluster-mode-descr-ip-tion",
+                      "zh/tke-server-less-cluster-guide/tke-server-less-cluster-management/cluster-lifecycle",
+                      "zh/tke-standard-cluster-guide/cluster-management/create-cluster-new-version",
+                      "zh/tke-standard-cluster-guide/cluster-management/change-cluster-operating-system",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/delete-cluster",
+                      "zh/tke-standard-cluster-guide/cluster-management/cluster-scaling",
+                      "zh/tke-server-less-cluster-guide/tke-server-less-cluster-management/connect-cluster",
+                      "zh/tke-standard-cluster-guide/cluster-management/upgrade-cluster",
+                      "zh/tke-standard-cluster-guide/cluster-management/cluster-enable-ip-vs",
+                      "zh/tke-standard-cluster-guide/cluster-management/custom-kube-rnetes-component-startup-parameters",
+                      "zh/tke-standard-cluster-guide/cluster-management/use-tencent-cloud-key-management-system-kms-perform-etcd-data-encryption"
+                    ]
+                  },
+                  {
+                    "group": "镜像",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/image/image-overview",
+                      "zh/tke-standard-cluster-guide/image/custom-image-descr-ip-tion"
+                    ]
+                  },
+                  {
+                    "group": "Worker 节点介绍",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/node-overview",
+                      "zh/tke-standard-cluster-guide/regular-node-management/node-pool-overview",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/node-lifecycle",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/node-resources-reserved-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/node-resources-reserved-algorithm-new",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/add-node",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/remove-node",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/evict-or-cordon-node",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/settings-node-startup-scr-ip-t",
+                      "zh/tke-standard-cluster-guide/worker-node-introduction/settings-node-label"
+                    ]
+                  },
+                  {
+                    "group": "普通节点管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/regular-node-management/regular-node-support-cvm-instance-type",
+                      "zh/tke-standard-cluster-guide/regular-node-management/node-pool-overview",
+                      "zh/tke-standard-cluster-guide/regular-node-management/create-node-pool",
+                      "zh/tke-standard-cluster-guide/regular-node-management/view-node-pool",
+                      "zh/tke-standard-cluster-guide/regular-node-management/adjust-node-pool",
+                      "zh/tke-standard-cluster-guide/regular-node-management/delete-node-pool",
+                      "zh/tke-standard-cluster-guide/regular-node-management/view-node-pool-scaling-records",
+                      "zh/tke-standard-cluster-guide/regular-node-management/add-standalone-regular-node",
+                      "zh/tke-standard-cluster-guide/regular-node-management/node-pool-faq",
+                      "zh/tke-standard-cluster-guide/regular-node-management/node-initialization-process-faq"
+                    ]
+                  },
+                  {
+                    "group": "原生节点管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-overview",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-features-support-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/native-node-management/purchase-native-node",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-product-pricing",
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/overdue-payment-descr-ip-tion",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/monthly-subscr-ip-tion-instance-refund-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/native-node-management/pay-as-you-go-instance-convert-monthly-subscr-ip-tion",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-lifecycle",
+                      "zh/tke-standard-cluster-guide/native-node-management/new-build-native-node",
+                      "zh/tke-standard-cluster-guide/native-node-management/modify-native-node",
+                      "zh/tke-standard-cluster-guide/native-node-management/delete-native-node",
+                      "zh/tke-standard-cluster-guide/native-node-management/service-upgrade-guide",
+                      "zh/tke-standard-cluster-guide/native-node-management/fault-self-healing-rules",
+                      "zh/tke-standard-cluster-guide/native-node-management/declarative-operations-practice",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-scaling",
+                      "zh/tke-standard-cluster-guide/native-node-management/pod-in-place-resize",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-enable-public-network-access",
+                      "zh/tke-standard-cluster-guide/native-node-management/management-parameters-introduction",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-login-method",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-underlying-host-abnormal-alert",
+                      "zh/tke-standard-cluster-guide/native-node-management/native-node-faq"
+                    ]
+                  },
+                  {
+                    "group": "超级节点管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/super-node-management/super-node-overview",
+                      {
+                        "group": "购买超级节点",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-super-node/resources-specifications",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-super-node/super-node-price-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-super-node/billing-mode-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-super-node/monthly-subscr-ip-tion-super-node-refund-descr-ip-tion"
+                        ]
+                      },
+                      {
+                        "group": "购买预留券",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-reserved-instances/reserved-instances-overview",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-reserved-instances/reserved-instances-pricing",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-reserved-instances/reserved-instances-use-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-reserved-instances/reserved-instances-management",
+                          "zh/tke-standard-cluster-guide/super-node-management/purchase-reserved-instances/reserved-instances-refund-descr-ip-tion"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/super-node-management/spot-mode-descr-ip-tion",
+                      {
+                        "group": "使用超级节点",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/new-build-super-node",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/super-node-scheduling-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/super-node-schedulable-pod-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/scheduling-pod-to-super-node",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/super-node-annotation-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/specify-resources-specifications",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/super-node-on-support-run-daemonset",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/collect-super-node-on-pod-log",
+                          "zh/tke-standard-cluster-guide/super-node-management/use-super-node/image-cache"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/super-node-management/super-node-faq"
+                    ]
+                  },
+                  {
+                    "group": "注册节点管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/registered-node-management/registered-node-overview",
+                      "zh/tke-standard-cluster-guide/registered-node-management/registered-node-price-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/registered-node-management/network-mode-dedicated-line",
+                      "zh/tke-standard-cluster-guide/registered-node-management/create-registered-node-dedicated-line",
+                      "zh/tke-standard-cluster-guide/registered-node-management/create-registered-node-public-network",
+                      "zh/tke-standard-cluster-guide/registered-node-management/edit-registered-node-pool",
+                      "zh/tke-standard-cluster-guide/registered-node-management/remove-registered-node",
+                      "zh/tke-standard-cluster-guide/registered-node-management/traffic-access",
+                      "zh/tke-standard-cluster-guide/registered-node-management/registered-node-faq"
+                    ]
+                  },
+                  {
+                    "group": "内存压缩",
+                    "pages": [
+                      "zh/tke-scheduling/native-node-dedicated-scheduler/use-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/memory-compression/compression"
+                    ]
+                  },
+                  {
+                    "group": "GPU 共享",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/gpu-sharing/q-gpu-overview",
+                      "zh/tke-standard-cluster-guide/gpu-sharing/use-q-gpu"
+                    ]
+                  },
+                  {
+                    "group": "qGPU 离在线混部",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/q-gpu-online-offline-co-location/q-gpu-online-offline-co-location-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/q-gpu-online-offline-co-location/use-q-gpu-online-offline-co-location"
+                    ]
+                  },
+                  {
+                    "group": "Kubernetes 对象管理",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/tke-standard-cluster-guide/kube-rnetes-object-management/namespaces",
+                      {
+                        "group": "工作负载",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/deployment-management",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/statefulset-management",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/daemonset-management",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/cronjob-management",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/job-management",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/settings-workloads-resources-limits",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/settings-workloads-scheduling-rules",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/settings-workloads-health-check",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/settings-workloads-run-command-parameters",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads/use-tcr-enterprise-instance-internal-container-image-create-workloads"
+                        ]
+                      },
+                      {
+                        "group": "配置",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/configuration/configmap-management",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/configuration/secret-management"
+                        ]
+                      },
+                      {
+                        "group": "工作负载伸缩",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads-scaling/horizontal-scaling-hpa",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads-scaling/horizontal-scaling-basic-operations",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads-scaling/horizontal-auto-scaling-metrics-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads-scaling/scheduled-horizontal-scaling-hpc",
+                          "zh/tke-standard-cluster-guide/kube-rnetes-object-management/workloads-scaling/predictive-horizontal-scaling-ehpa"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Service 管理",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/tke-standard-cluster-guide/service-management/service-basic-features",
+                      "zh/tke-standard-cluster-guide/service-management/service-load-balancing-configuration",
+                      "zh/tke-standard-cluster-guide/service-management/service-use-existing-clb",
+                      "zh/tke-standard-cluster-guide/service-management/service-backend-selection",
+                      "zh/tke-standard-cluster-guide/service-management/service-cross-vpc-binding",
+                      {
+                        "group": "Service 优雅停机",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/service-management/service-graceful-shutdown/node-graceful-offline",
+                          "zh/tke-standard-cluster-guide/service-management/service-graceful-shutdown/pod-graceful-delete"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/service-management/use-load-balancer-direct-connect-pod-mode-service",
+                      "zh/tke-standard-cluster-guide/service-management/multiple-service-reuse-clb",
+                      "zh/tke-standard-cluster-guide/service-management/service-extension-protocol",
+                      "zh/tke-standard-cluster-guide/service-management/clb-target-group",
+                      "zh/tke-standard-cluster-guide/service-management/service-annotation-descr-ip-tion"
+                    ]
+                  },
+                  {
+                    "group": "Ingress 管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/ingress-management/ingress-controller-s-descr-ip-tion",
+                      {
+                        "group": "CLB 类型 Ingress",
+                        "pages": [
+                          "zh/practice-tutorial/service-deployment/overview",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-basic-features",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-use-existing-clb",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-use-tke-service-config-configuration-clb",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-cross-vpc-binding",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-redirect",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-hybrid-use-http-and-https-protocol",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-graceful-shutdown",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-certificate-configuration",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-configuration-dual-algorithm-certificate",
+                          "zh/tke-standard-cluster-guide/ingress-management/clb-type-ingress/ingress-annotation-descr-ip-tion"
+                        ]
+                      },
+                      {
+                        "group": "Nginx 类型 Ingress(停止更新)",
+                        "pages": [
+                          "zh/practice-tutorial/service-deployment/overview",
+                          "zh/tke-standard-cluster-guide/ingress-management/nginx-type-ingress-stop-update/install-nginx-ingress-instance",
+                          "zh/tke-standard-cluster-guide/ingress-management/nginx-type-ingress-stop-update/use-nginx-ingress-object-access-cluster-external-traffic",
+                          "zh/tke-standard-cluster-guide/ingress-management/nginx-type-ingress-stop-update/nginx-ingress-log-configuration",
+                          "zh/tke-standard-cluster-guide/ingress-management/nginx-type-ingress-stop-update/through-terraform-install-nginx-plugin-instance"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "存储管理",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/tke-standard-cluster-guide/storage-management/use-object-storage-cos",
+                      "zh/tke-standard-cluster-guide/storage-management/use-data-accelerator-goosefs",
+                      {
+                        "group": "使用文件存储 CFS",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/storage-management/use-file-storage-cfs/file-storage-use-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/storage-management/use-file-storage-cfs/storageclass-management-file-storage",
+                          "zh/tke-standard-cluster-guide/storage-management/use-file-storage-cfs/pv-pvc-management-file-storage"
+                        ]
+                      },
+                      {
+                        "group": "使用云硬盘 CBS",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/storage-management/use-disk-cbs/disk-use-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/storage-management/use-disk-cbs/storageclass-management-disk",
+                          "zh/tke-standard-cluster-guide/storage-management/use-disk-cbs/pv-pvc-management-disk"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/storage-management/other-storage-volume-use-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/storage-management/pv-pvc-binding-rules"
+                    ]
+                  },
+                  {
+                    "group": "策略管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/policy-management/application-and-component-features-management-descr-ip-tion"
+                    ]
+                  },
+                  {
+                    "group": "组件管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/component-management/extensions-overview",
+                      "zh/tke-standard-cluster-guide/component-management/component-lifecycle-management",
+                      {
+                        "group": "CBS-CSI 说明",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/component-management/cbs-csi-descr-ip-tion/cbs-csi-introduction",
+                          "zh/tke-standard-cluster-guide/component-management/cbs-csi-descr-ip-tion/through-cbs-csi-avoid-disk-cross-availability-zones-mount",
+                          "zh/tke-standard-cluster-guide/component-management/cbs-csi-descr-ip-tion/online-expansion-disk",
+                          "zh/tke-standard-cluster-guide/component-management/cbs-csi-descr-ip-tion/create-snapshot-use-snapshot-come-recovery-volume"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/component-management/cos-csi-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/cfsturbo-csi-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/cfs-csi-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/oom-guard-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/node-problem-detector-plus-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/tcr-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/cerberus-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/dns-autoscaler-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/rdma-agent-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/enp-ebpf-network-policies-use-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/nginx-ingress-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/network-policy-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/ip-masq-agent-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/nvidia-gpu-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/tke-karpenter-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/hpc-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/cluster-autoscaler-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/de-scheduler-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/dynamic-scheduler-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/goosefs-csi-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/node-local-dns-cache-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/tke-event-collector-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/tke-log-agent-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/tke-monitor-agent-descr-ip-tion",
+                      "zh/tke-standard-cluster-guide/component-management/user-group-access-control-descr-ip-tion"
+                    ]
+                  },
+                  {
+                    "group": "应用管理",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/tke-standard-cluster-guide/application-management/use-application",
+                      "zh/tke-standard-cluster-guide/application-management/local-helm-client-connect-cluster",
+                      "zh/tke-standard-cluster-guide/application-management/application-marketplace"
+                    ]
+                  },
+                  {
+                    "group": "网络管理",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/network-management/container-network-overview",
+                      "zh/tke-standard-cluster-guide/network-management/container-cluster-network-solution-selection",
+                      "zh/tke-standard-cluster-guide/network-management/container-cluster-network-planning",
+                      {
+                        "group": "GlobalRouter 模式",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/network-management/global-router-mode/global-router-mode-introduction",
+                          "zh/tke-standard-cluster-guide/network-management/global-router-mode/same-region-and-cross-regions-global-router-mode-cluster-between-interconnect",
+                          "zh/tke-standard-cluster-guide/network-management/global-router-mode/global-router-mode-cluster-and-idc-interconnect",
+                          "zh/tke-standard-cluster-guide/network-management/global-router-mode/registered-global-router-mode-cluster-to-cloud-connect-network"
+                        ]
+                      },
+                      {
+                        "group": "VPC-CNI 模式",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/vpc-cni-mode-introduction",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/multiple-pod-sharing-network-card-mode",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/pod-between-exclusive-network-card-mode",
+                          {
+                            "group": "固定 IP 模式使用说明",
+                            "pages": [
+                              "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/fixed-ip-mode-use-descr-ip-tion/fixed-ip-use-method",
+                              "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/fixed-ip-mode-use-descr-ip-tion/fixed-ip-related-features"
+                            ]
+                          },
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/non-fixed-ip-mode-use-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/vpc-cni-mode-and-other-cloud-resources-idc-interconnect",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/vpc-cni-mode-security-group-use-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/pod-connect-binding-elastic-public-network-ip-use-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/vpc-cni-eni-ip-amd-component-introduction",
+                          "zh/tke-standard-cluster-guide/network-management/vpc-cni-mode/vpc-cni-mode-pod-quantity-limits"
+                        ]
+                      },
+                      {
+                        "group": "Cilium-Overlay 模式",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/network-management/cilium-overlay-mode/cilium-overlay-mode-introduction"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Dataplane V2 转发模式",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/dataplane-v2-forwarding-mode/dataplane-v2-introduction",
+                      "zh/tke-standard-cluster-guide/dataplane-v2-forwarding-mode/use-dataplane-v2"
+                    ]
+                  },
+                  {
+                    "group": "可观测性",
+                    "pages": [
+                      "zh/tke-standard-cluster-guide/observability/container-service-observability-system-overview",
+                      {
+                        "group": "日志管理",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/observability/log-management/log-collect-overview",
+                          "zh/tke-standard-cluster-guide/observability/log-management/collect-container-log-to-cls",
+                          "zh/tke-standard-cluster-guide/observability/log-management/use-crd-configuration-log-collect",
+                          "zh/tke-standard-cluster-guide/observability/log-management/use-crd-perform-log-collect-configuration-guidance",
+                          "zh/tke-standard-cluster-guide/observability/log-management/log-config-json-format-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/observability/log-management/log-component-version-upgrade"
+                        ]
+                      },
+                      {
+                        "group": "审计管理",
+                        "pages": [
+                          "zh/tke-server-less-cluster-guide/operations-center/audit-management/audit-log",
+                          "zh/tke-server-less-cluster-guide/operations-center/audit-management/audit-dashboard"
+                        ]
+                      },
+                      {
+                        "group": "事件管理",
+                        "pages": [
+                          "zh/tke-server-less-cluster-guide/operations-center/event-management/event-log",
+                          "zh/tke-server-less-cluster-guide/operations-center/event-management/event-dashboard"
+                        ]
+                      },
+                      {
+                        "group": "监控管理",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/observability/management/basic-and-alert",
+                          "zh/tke-standard-cluster-guide/observability/management/alert-overview",
+                          "zh/tke-standard-cluster-guide/observability/management/view-data",
+                          "zh/tke-standard-cluster-guide/observability/management/and-alert-metrics-column-table",
+                          "zh/tke-standard-cluster-guide/observability/management/gpu-metrics-get"
+                        ]
+                      },
+                      {
+                        "group": "控制面组件监控",
+                        "pages": [
+                          "zh/tke-standard-cluster-guide/observability/control-plane-component/view-tke-cluster-control-plane-component",
+                          "zh/tke-standard-cluster-guide/observability/control-plane-component/kube-api-server-component-metrics-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/observability/control-plane-component/kube-scheduler-component-metrics-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/observability/control-plane-component/kube-controller-manager-component-metrics-descr-ip-tion",
+                          "zh/tke-standard-cluster-guide/observability/control-plane-component/user-self-built-prometheus-collect-control-plane"
+                        ]
+                      },
+                      "zh/tke-standard-cluster-guide/observability/application-performance-management",
+                      "zh/tke-standard-cluster-guide/observability/alert-management",
+                      "zh/tke-standard-cluster-guide/observability/health-check",
+                      "zh/tke-standard-cluster-guide/observability/risk-push"
+                    ]
+                  },
+                  {
+                    "group": "备份中心",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/tke-standard-cluster-guide/backup-center/backup-repository",
+                      "zh/tke-standard-cluster-guide/backup-center/backup-management",
+                      "zh/tke-standard-cluster-guide/backup-center/recovery-management",
+                      "zh/tke-standard-cluster-guide/backup-center/backup-recovery-practice"
+                    ]
+                  },
+                  "zh/tke-standard-cluster-guide/container-login-method"
+                ]
+              },
+              {
+                "group": "TKE Serverless 集群指南",
+                "pages": [
+                  "zh/tke-server-less-cluster-guide/tke-server-less-cluster-overview",
+                  {
+                    "group": "购买 TKE Serverless 集群",
+                    "pages": [
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/regions-availability-zones",
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/billing-overview",
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/purchase-limits",
+                      "zh/tke-server-less-cluster-guide/purchase-tke-server-less-cluster/overdue-payment-descr-ip-tion"
+                    ]
+                  },
+                  {
+                    "group": "TKE Serverless 集群管理",
+                    "pages": [
+                      "zh/cloud-native-service-guide/cloud-native-etcd/create-cluster",
+                      "zh/tke-server-less-cluster-guide/tke-server-less-cluster-management/connect-cluster",
+                      "zh/tke-server-less-cluster-guide/tke-server-less-cluster-management/cluster-lifecycle",
+                      "zh/tke-server-less-cluster-guide/tke-server-less-cluster-management/item"
+                    ]
+                  },
+                  {
+                    "group": "Kubernetes 对象管理",
+                    "pages": [
+                      "zh/tke-server-less-cluster-guide/kube-rnetes-object-management/workloads-management",
+                      "zh/tke-server-less-cluster-guide/kube-rnetes-object-management/service-management",
+                      "zh/tke-server-less-cluster-guide/kube-rnetes-object-management/other-resources-management"
+                    ]
+                  },
+                  "zh/tke-server-less-cluster-guide/annotation-descr-ip-tion",
+                  "zh/tke-server-less-cluster-guide/server-less-cluster-all-configuration-descr-ip-tion",
+                  {
+                    "group": "运维中心",
+                    "pages": [
+                      "zh/tke-registered-cluster-guide/operations-guide/log-collect",
+                      {
+                        "group": "审计管理",
+                        "pages": [
+                          "zh/tke-server-less-cluster-guide/operations-center/audit-management/audit-log",
+                          "zh/tke-server-less-cluster-guide/operations-center/audit-management/audit-dashboard"
+                        ]
+                      },
+                      {
+                        "group": "事件管理",
+                        "pages": [
+                          "zh/tke-server-less-cluster-guide/operations-center/event-management/event-log",
+                          "zh/tke-server-less-cluster-guide/operations-center/event-management/event-dashboard"
+                        ]
+                      }
+                    ]
+                  },
+                  "zh/tke-server-less-cluster-guide/alert"
+                ]
+              },
+              {
+                "group": "TKE 注册集群指南",
+                "pages": [
+                  {
+                    "group": "注册集群管理",
+                    "pages": [
+                      "zh/tke-registered-cluster-guide/registered-cluster-management/create-registered-cluster",
+                      "zh/tke-registered-cluster-guide/registered-cluster-management/connect-registered-cluster",
+                      "zh/tke-registered-cluster-guide/registered-cluster-management/solution-divide-registered-cluster"
+                    ]
+                  },
+                  {
+                    "group": "运维指南",
+                    "pages": [
+                      "zh/tke-registered-cluster-guide/operations-guide/log-collect",
+                      "zh/tke-registered-cluster-guide/operations-guide/cluster-audit",
+                      "zh/tke-registered-cluster-guide/operations-guide/event-storage"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "TKE Insight",
+                "pages": [
+                  "zh/tke-insight/cost-insight",
+                  "zh/tke-insight/node-map",
+                  "zh/tke-insight/workload-map"
+                ]
+              },
+              {
+                "group": "TKE 调度",
+                "pages": [
+                  {
+                    "group": "作业调度",
+                    "pages": [
+                      "zh/tke-scheduling/job-scheduling/default-scheduler-scheduling-policy-configuration",
+                      "zh/tke-scheduling/job-scheduling/request-intelligent-recommendation",
+                      "zh/tke-scheduling/job-scheduling/preemptible-job"
+                    ]
+                  },
+                  {
+                    "group": "原生节点专用调度器",
+                    "pages": [
+                      "zh/tke-scheduling/native-node-dedicated-scheduler/auto-defragmentation",
+                      "zh/tke-scheduling/native-node-dedicated-scheduler/product-introduction",
+                      "zh/tke-scheduling/native-node-dedicated-scheduler/use-descr-ip-tion",
+                      "zh/tke-scheduling/native-node-dedicated-scheduler/scheduling-policy-configuration"
+                    ]
+                  },
+                  "zh/tke-scheduling/custom-resources-priority-placement-policy",
+                  {
+                    "group": "精细调度",
+                    "pages": [
+                      "zh/tke-scheduling/fine-grained-scheduling/qos-agent",
+                      "zh/tke-scheduling/fine-grained-scheduling/cpu-use-priority",
+                      "zh/tke-scheduling/fine-grained-scheduling/cpu-burst",
+                      "zh/tke-scheduling/fine-grained-scheduling/cpu-hyper-threading-isolation",
+                      "zh/tke-scheduling/fine-grained-scheduling/application-startup-hour-cpu-burst",
+                      "zh/tke-scheduling/fine-grained-scheduling/memory-fine-grained-scheduling",
+                      "zh/tke-scheduling/fine-grained-scheduling/network-fine-grained-scheduling",
+                      "zh/tke-scheduling/fine-grained-scheduling/disk-io-fine-grained-scheduling"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "云原生服务指南",
+                "pages": [
+                  {
+                    "group": "云原生 etcd",
+                    "pages": [
+                      "zh/cloud-native-service-guide/cloud-native-etcd/cloud-native-etcd-overview",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/purchase-guide",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/monthly-subscr-ip-tion-instance-refund-descr-ip-tion",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/cloud-native-etcd-version-maintenance",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/version-maintenance-mechanism",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/version-changes-descr-ip-tion",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/account-authorization",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/create-cluster",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/alert-configuration",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/node-expansion-resize",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/node-multi-az-adjust",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/auto-compression-management",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/snapshot-management",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/data-sync",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/delete-cluster",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/cluster-troubleshooting",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/snapshot-failure",
+                      "zh/cloud-native-service-guide/cloud-native-etcd/data-amount-abnormal"
+                    ]
+                  },
+                  {
+                    "group": "Prometheus 监控服务",
+                    "pages": [
+                      "zh/cloud-native-service-guide/prometheus-service/prometheus-overview",
+                      "zh/cloud-native-service-guide/prometheus-service/create-instance",
+                      "zh/cloud-native-service-guide/prometheus-service/associate-cluster",
+                      "zh/cloud-native-service-guide/prometheus-service/data-collect-configuration",
+                      "zh/cloud-native-service-guide/prometheus-service/streamline-metrics",
+                      "zh/cloud-native-service-guide/prometheus-service/alert-history",
+                      "zh/cloud-native-service-guide/prometheus-service/billing-method-resources-use",
+                      "zh/cloud-native-service-guide/prometheus-service/destroy-instance"
+                    ]
+                  }
+                ]
+              },
+              "tke-on-distributed-cloud",
+              {
+                "group": "实践教程",
+                "pages": [
+                  {
+                    "group": "集群",
+                    "pages": [
+                      "zh/practice-tutorial/cluster/build-cluster-selection-recommendation",
+                      "zh/practice-tutorial/cluster/implement-independent-cluster-master-disaster-recovery",
+                      "zh/practice-tutorial/cluster/use-private-dns-implement-intranet-access-cluster-hour-private-domain-resolution",
+                      "zh/practice-tutorial/cluster/cluster-migration",
+                      "zh/practice-tutorial/cluster/edge-cluster-migration-to-tke-standard-cluster-registered-node-public-network"
+                    ]
+                  },
+                  {
+                    "group": "Serverless 集群",
+                    "pages": [
+                      "zh/practice-tutorial/server-less-cluster/through-nat-gateway-access-external-network",
+                      "zh/practice-tutorial/server-less-cluster/through-elastic-public-network-ip-access-external-network",
+                      "zh/practice-tutorial/server-less-cluster/at-server-less-cluster-on-play-with-deep-learning",
+                      "zh/practice-tutorial/server-less-cluster/build-deep-learning-container-image",
+                      "zh/practice-tutorial/server-less-cluster/at-tke-server-less-on-run-deep-learning",
+                      "zh/practice-tutorial/server-less-cluster/public-network-access-related",
+                      "zh/faq/operations-category/log-collect-related",
+                      "zh/practice-tutorial/server-less-cluster/server-less-cluster-custom-dns-service"
+                    ]
+                  },
+                  {
+                    "group": "调度",
+                    "pages": [
+                      "zh/practice-tutorial/scheduling/install-co-scheduling-implement-batch-scheduling",
+                      "zh/practice-tutorial/scheduling/native-node-improve-cluster-bin-packing-rate"
+                    ]
+                  },
+                  {
+                    "group": "安全",
+                    "pages": [
+                      "zh/practice-tutorial/security/pod-security-group",
+                      "zh/practice-tutorial/security/container-image-signature-and-verification",
+                      "zh/practice-tutorial/security/pod-use-cam-to-database-identity-verification",
+                      "zh/practice-tutorial/security/use-external-secret-operator-import-tencent-cloud-ssm-credentials"
+                    ]
+                  },
+                  {
+                    "group": "服务部署",
+                    "pages": [
+                      "zh/practice-tutorial/service-deployment/reasonable-utilize-node-resources",
+                      "zh/practice-tutorial/service-deployment/overview",
+                      "zh/practice-tutorial/service-deployment/settings-request-and-limit",
+                      "zh/practice-tutorial/service-deployment/resources-reasonable-allocate",
+                      "zh/practice-tutorial/service-deployment/application-high-availability-deployment",
+                      "zh/practice-tutorial/service-deployment/workloads-smooth-upgrade",
+                      "zh/practice-tutorial/service-deployment/docker-run-parameters-adaptation",
+                      "zh/practice-tutorial/service-deployment/solve-container-internal-timezone-consistency-issue",
+                      "zh/practice-tutorial/service-deployment/container-coredump-persistence",
+                      "zh/practice-tutorial/service-deployment/at-tke-middle-use-dynamic-admission-controller"
+                    ]
+                  },
+                  {
+                    "group": "网络",
+                    "pages": [
+                      {
+                        "group": "DNS 相关",
+                        "pages": [
+                          "zh/practice-tutorial/network/dns-related/tke-dns-best-practices",
+                          "zh/practice-tutorial/network/dns-related/coredns-log-dashboard-use-guide",
+                          "zh/practice-tutorial/network/dns-related/at-tke-cluster-middle-use-node-local-dns-cache",
+                          "zh/practice-tutorial/network/dns-related/at-tke-middle-implement-custom-domain-resolution",
+                          "zh/practice-tutorial/network/dns-related/at-tke-middle-configuration-external-dns",
+                          "zh/practice-tutorial/network/dns-related/from-kube-dns-switch-to-coredns",
+                          "zh/practice-tutorial/network/dns-related/coredns-service-account-token-expired-questions-solution",
+                          "zh/practice-tutorial/network/dns-related/tke-cluster-coredns-use-deprecated-api-questions-solution"
+                        ]
+                      },
+                      {
+                        "group": "自建 Nginx Ingress 实践教程",
+                        "pages": [
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/quick-start",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/custom-load-balancer",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/enable-clb-direct-connect",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/high-concurrency-scenario-optimization",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/high-availability-configuration-optimization",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/observability-integration",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/access-tencent-cloud-waf",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/install-multiple-item-nginx-ingress-controller",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/from-tke-nginx-ingress-plugin-migrate-to-self-built-nginx-ingress",
+                          "zh/practice-tutorial/network/self-built-nginx-ingress-practice-tutorial/values-yaml-complete-configuration-examples"
+                        ]
+                      },
+                      "zh/practice-tutorial/network/ingress-nginx-application-deployment-guide",
+                      "zh/practice-tutorial/network/at-tke-use-envoy-gateway-traffic-gateway",
+                      "zh/practice-tutorial/network/core-application-traffic-complete-lossless-upgrade",
+                      "zh/practice-tutorial/network/use-network-policy-perform-network-access-control",
+                      "zh/practice-tutorial/network/nginx-upgrade-best-practices",
+                      "zh/practice-tutorial/network/nginx-ingress-high-concurrency-practice",
+                      "zh/practice-tutorial/network/nginx-ingress-best-practices",
+                      "zh/practice-tutorial/network/at-tke-on-to-pod-perform-bandwidth-rate-limiting",
+                      "zh/practice-tutorial/network/tke-based-on-elastic-network-card-direct-connect-pod-network-load-balancing",
+                      "zh/practice-tutorial/network/at-tke-on-use-load-balancing-direct-connect-pod",
+                      "zh/practice-tutorial/network/at-tke-middle-get-client-real-source-ip",
+                      "zh/practice-tutorial/network/at-tke-on-use-traefik-ingress"
+                    ]
+                  },
+                  {
+                    "group": "发布",
+                    "pages": [
+                      "zh/practice-tutorial/release/use-clb-implement-simple-blue-green-release-canary-release"
+                    ]
+                  },
+                  {
+                    "group": "日志",
+                    "pages": [
+                      "zh/practice-tutorial/log/tke-log-collect-best-practices",
+                      "zh/practice-tutorial/log/nginx-ingress-custom-log",
+                      "zh/practice-tutorial/log/tke-use-logrotate-rotate-nginx-ingress-access-log",
+                      "zh/practice-tutorial/log/use-cls-alert-abnormal-resources"
+                    ]
+                  },
+                  {
+                    "group": "监控",
+                    "pages": [
+                      "zh/practice-tutorial/untitled/jvm-access",
+                      "zh/practice-tutorial/untitled/mysql-exporter-access",
+                      "zh/practice-tutorial/untitled/self-built-prometheus-tke-cluster",
+                      "zh/practice-tutorial/untitled/tencent-cloud-prometheus-one-click-associate-container-service",
+                      "zh/practice-tutorial/untitled/one-click-access-tencent-cloud-application-performance-apm"
+                    ]
+                  },
+                  {
+                    "group": "运维",
+                    "pages": [
+                      "zh/practice-tutorial/operations/tke-cluster-middle-node-remove-again-input-operations-guide",
+                      "zh/practice-tutorial/operations/use-ansible-batch-operations-tke-node",
+                      "zh/practice-tutorial/operations/use-cluster-audit-questions",
+                      "zh/practice-tutorial/operations/for-tke-ingress-certificate-renewal",
+                      "zh/practice-tutorial/operations/use-cert-manager-issue-free-certificate",
+                      "zh/practice-tutorial/operations/use-cert-manager-for-dns-pod-domain-issue-free-certificate",
+                      "zh/practice-tutorial/operations/use-tke-npd-plus-plugin-enhance-node-fault-self-healing-capability-power",
+                      "zh/practice-tutorial/operations/use-kube-cm-management-multi-cluster-kube-config",
+                      "zh/practice-tutorial/operations/use-tke-audit-event-service-quick-questions",
+                      "zh/practice-tutorial/operations/at-tke-middle-custom-rbac-authorization",
+                      "zh/practice-tutorial/operations/cleanup-deregistered-tencent-cloud-account-resources"
+                    ]
+                  },
+                  {
+                    "group": "Terraform",
+                    "pages": [
+                      "zh/practice-tutorial/terraform/use-terraform-management-tke-cluster-node-pool"
+                    ]
+                  },
+                  {
+                    "group": "DevOps",
+                    "pages": [
+                      "zh/practice-tutorial/devops/at-containerd-cluster-middle-use-docker-make-image-build-service",
+                      "zh/practice-tutorial/devops/at-tke-on-deployment-jenkins"
+                    ]
+                  },
+                  {
+                    "group": "弹性伸缩",
+                    "pages": [
+                      "zh/practice-tutorial/elastic-scaling/event-driven-elastic-scaling-best-practices-keda",
+                      "zh/practice-tutorial/elastic-scaling/understand-keda",
+                      "zh/practice-tutorial/elastic-scaling/at-tke-on-deployment-keda",
+                      "zh/practice-tutorial/elastic-scaling/scheduled-horizontal-scaling-cron-trigger",
+                      "zh/practice-tutorial/elastic-scaling/multi-level-service-sync-horizontal-scaling-workload-trigger",
+                      "zh/practice-tutorial/elastic-scaling/based-on-prometheus-custom-metrics-elastic-scaling",
+                      "zh/practice-tutorial/elastic-scaling/based-on-clb-metrics-horizontal-scaling",
+                      "zh/practice-tutorial/elastic-scaling/based-on-apache-pulsar-message-queue-elastic-scaling",
+                      "zh/practice-tutorial/elastic-scaling/based-on-cloud-native-api-gateway-metrics-horizontal-scaling",
+                      "zh/practice-tutorial/elastic-scaling/cluster-elastic-scaling-practice",
+                      "zh/practice-tutorial/elastic-scaling/use-tke-autoscaling-placeholder-implement-second-level-elastic-scaling",
+                      "zh/practice-tutorial/elastic-scaling/at-tke-on-install-metrics-server",
+                      "zh/practice-tutorial/elastic-scaling/at-tke-on-use-custom-metrics-perform-elastic-scaling",
+                      "zh/practice-tutorial/elastic-scaling/at-tke-on-utilize-hpa-implement-business-elastic-scaling",
+                      "zh/practice-tutorial/elastic-scaling/according-to-different-business-scenario-adjust-hpa-scaling-sensitivity"
+                    ]
+                  },
+                  {
+                    "group": "容器化",
+                    "pages": [
+                      "zh/practice-tutorial/containerization/overseas-image-pull-acceleration",
+                      "zh/practice-tutorial/containerization/image-layering-best-practices"
+                    ]
+                  },
+                  {
+                    "group": "成本管理",
+                    "pages": [
+                      "zh/practice-tutorial/cost-management/resource-utilization-improve-tools-collection"
+                    ]
+                  },
+                  {
+                    "group": "混合云",
+                    "pages": [
+                      "zh/practice-tutorial/hybrid-cloud/idc-cluster-add-super-node-for-elastic-expansion"
+                    ]
+                  },
+                  {
+                    "group": "AI",
+                    "pages": [
+                      "zh/practice-tutorial/ai/at-tke-on-deployment-ai-large-model",
+                      "zh/practice-tutorial/ai/deployment-large-model-faq",
+                      "zh/practice-tutorial/ai/at-tke-on-deployment-full-version-deepseek-r1-sglang",
+                      "zh/practice-tutorial/ai/use-tke-complete-deployment-production-grade-stable-diffusion",
+                      "zh/practice-tutorial/ai/use-tke-quick-deployment-chatglm",
+                      "zh/practice-tutorial/ai/use-tke-super-node-quick-experience-stable-diffusion",
+                      "zh/practice-tutorial/ai/tke-server-less-run-chatglm-6b-fine-tuning",
+                      "zh/practice-tutorial/ai/at-tke-on-run-based-on-nccl-rdma-distributed-training-task",
+                      "zh/practice-tutorial/ai/at-tke-on-use-aibrix-perform-multi-node-distributed-inference",
+                      "zh/practice-tutorial/ai/based-on-tke-deployment-dify-best-practices"
+                    ]
+                  },
+                  {
+                    "group": "游戏",
+                    "pages": [
+                      "zh/practice-tutorial/game/use-clb-for-pod-allocate-public-network-address-mapping"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "故障处理",
+                "pages": [
+                  "zh/fault-handling/at-kube-rnetes-cluster-middle-how-to-according-to-no-permission-information-create-rbac-permissions-policy",
+                  "zh/fault-handling/nginx-ingress-version-too-low-cause-cluster-cannot-upgrade-to-122-above",
+                  "zh/fault-handling/node-common-error-and-handling",
+                  "zh/fault-handling/cbs-csi-common-error-handling",
+                  "zh/fault-handling/node-disk-full-troubleshooting-handling",
+                  "zh/fault-handling/node-high-load-troubleshooting-handling",
+                  "zh/fault-handling/node-memory-fragmentation-troubleshooting-handling",
+                  "zh/fault-handling/cluster-dns-resolution-abnormal-troubleshooting-handling",
+                  "zh/fault-handling/cluster-kube-proxy-abnormal-troubleshooting-handling",
+                  "zh/fault-handling/cluster-api-server-network-cannot-access-troubleshooting-handling",
+                  "zh/fault-handling/service-ingress-network-cannot-access-troubleshooting-handling",
+                  "zh/fault-handling/service-ingress-common-error-handling",
+                  "zh/fault-handling/nginx-ingress-occasional-connection-refused",
+                  "zh/fault-handling/clb-ingress-create-error-troubleshooting-handling",
+                  "zh/fault-handling/pod-network-cannot-access-handling",
+                  {
+                    "group": "Pod 状态异常与处理措施",
+                    "pages": [
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-abnormal-overview",
+                      {
+                        "group": "Pod 异常排查工具",
+                        "pages": [
+                          "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-abnormal-tools/use-systemtap-locate-pod-abnormal-exit-reason",
+                          "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-abnormal-tools/through-exit-code-locate-pod-abnormal-exit-restart-reason"
+                        ]
+                      },
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-container-creating-or-waiting-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-image-pull-back-off-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-pending-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-terminating-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-completed-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-init-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-evicted-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-run-ning-status-but-not-normal-work",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-health-check-failure",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-about-crash-loop-back-off-status",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-oom-killed",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-scheduling-failed",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-mount-data-volume-failure",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/pod-infinite-restart-and-traffic-abnormal",
+                      "zh/fault-handling/pod-status-abnormal-and-handling-measures/container-process-active-exit"
+                    ]
+                  },
+                  "zh/fault-handling/for-data-disk-settings-filesystem-tags",
+                  "zh/fault-handling/authorization-cross-tencent-cloud-after-sales-operations-troubleshooting"
+                ]
+              },
+              "api-documentation",
+              {
+                "group": "常见问题",
+                "pages": [
+                  {
+                    "group": "TKE 标准集群",
+                    "pages": [
+                      "zh/faq/tke-standard-cluster/expansion-scale-down-related",
+                      "zh/faq/tke-standard-cluster/cluster-related",
+                      "zh/faq/tke-standard-cluster/registered-node-related",
+                      "zh/faq/tke-standard-cluster/how-to-selection-containerd-docker",
+                      "zh/faq/tke-standard-cluster/self-built-dns-cause-node-initialization-abnormal",
+                      "zh/faq/tke-standard-cluster/native-node-dedicated-scheduler-related"
+                    ]
+                  },
+                  {
+                    "group": "TKE Serverless 集群",
+                    "pages": [
+                      "zh/faq/tke-server-less-cluster/tke-server-less-cluster-related",
+                      "zh/faq/tke-server-less-cluster/load-balancing-related",
+                      "zh/faq/tke-server-less-cluster/super-node-related",
+                      "zh/faq/tke-server-less-cluster/image-repository-related"
+                    ]
+                  },
+                  {
+                    "group": "运维类",
+                    "pages": [
+                      "zh/faq/operations-category/basic-related",
+                      "zh/faq/operations-category/log-collect-related",
+                      "zh/faq/operations-category/prometheus-related"
+                    ]
+                  },
+                  {
+                    "group": "服务类",
+                    "pages": [
+                      "zh/faq/service-category/service-ingress-faq",
+                      "zh/faq/service-category/image-repository-category",
+                      "zh/faq/service-category/remote-terminal-category",
+                      "zh/faq/service-category/event-category",
+                      "zh/faq/service-category/resources-management-category"
+                    ]
+                  },
+                  "zh/faq/nginx-ingress-faq"
+                ]
+              },
+              "service-agreement",
+              "contact-us",
+              "glossary",
+              "hidden-entry-documentation"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "文档",
+          "href": "https://cloud.tencent.com/document/product/457",
+          "icon": "book-open-cover"
+        },
+        {
+          "anchor": "社区",
+          "href": "https://cloud.tencent.com/developer/column/1116",
+          "icon": "users"
+        },
+        {
+          "anchor": "控制台",
+          "href": "https://console.cloud.tencent.com/tke2",
+          "icon": "desktop"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/Group 1.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "文档",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "备案",
+        "href": "mailto:hi@mintlify.com"
+      },
+      {
+        "label": "控制台",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "看板",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}

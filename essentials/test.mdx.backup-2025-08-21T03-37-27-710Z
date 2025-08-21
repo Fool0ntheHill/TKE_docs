@@ -1,0 +1,35 @@
+---
+title: 'Test'
+description: 'test'
+---
+
+import MySnippet from '/snippets/my-snippet.mdx';
+import { myName, myObject } from '/snippets/my-snippet.mdx';
+
+## Titles
+
+### Subtitles
+
+**_bold and italic_**
+
+<button onClick={() => alert('Hello!')}>Click Me</button>
+
+To denote a `word` or `phrase` as code, enclose it in backticks (`).
+
+```java HelloWorld.java
+class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+```
+
+![title](/images/hero-light.png)
+
+<img height="5" src="https://doctest-1251707795.cos.ap-guangzhou.myqcloud.com/img/20250819210752314.png" />
+
+<iframe src="https://www.youtube.com/embed/4KzFe50RQkQ"> </iframe>
+
+
+
+

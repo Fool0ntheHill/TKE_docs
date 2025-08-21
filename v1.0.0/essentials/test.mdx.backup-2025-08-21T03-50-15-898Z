@@ -1,0 +1,21 @@
+---
+title: 'Test'
+description: 'test'
+---
+
+import MySnippet from '/snippets/my-snippet.mdx';
+import { myName, myObject } from '/snippets/my-snippet.mdx';
+
+## Titles
+
+### Subtitles
+
+**_bold and italic_**
+
+<button onClick={() => alert('Hello!')}>Click Me</button>
+
+To denote a `word` or `phrase` as code, enclose it in backticks (`).
+
+
+
+
